@@ -1,2 +1,31 @@
-# QA-Engineer-Take-Home-Assessment
-QA Engineer take-home assessment – Manual Testing, API Testing, SQL, Bug Reports and Test Strategy
+# QA Engineer Take-Home Assessment
+
+## Overview
+This repository contains my QA Engineer take-home assessment, covering product analysis, exploratory testing, test case design, API testing, SQL validation, defect reporting, and test strategy.
+
+## Application Under Test
+- Website: https://automationintesting.online/
+- API: https://restful-booker.herokuapp.com/
+- API Documentation: https://restful-booker.herokuapp.com/apidoc/index.html
+
+## Repository Contents
+- `report/` – Assessment report and bug reports
+- `test-cases/` – Test case Excel sheet
+- `api/` – Postman API testing collection
+- `sql/` – SQL queries and results
+- `evidence/` – Supporting screenshots, recordings, and evidence
+
+## Testing Scope
+- Product analysis and exploratory testing
+- Functional, negative, edge, integration, UI, and UX testing
+- API validation and CRUD workflows
+- SQL queries and data integrity checks
+- Defect documentation and risk-based test strategy
+
+## Walkthrough Video
+Video link: To be added
+
+## AI Tool Usage
+AI tools were used for assistance with structuring and reviewing documentation. The testing observations, test execution, and evidence were checked against the application and assessment work.
+
+
