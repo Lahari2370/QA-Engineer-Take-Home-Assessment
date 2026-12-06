@@ -11,9 +11,11 @@ This repository contains my QA Engineer take-home assessment, covering product a
 ## Repository Contents
 - `report/` – Assessment report and bug reports
 - `test-cases/` – Test case Excel sheet
-- `api/` – Postman API testing collection
+- `api/` – Postman API testing collection (JSON)
 - `sql/` – SQL queries and results
-- `evidence/` – Supporting screenshots, recordings, and evidence
+- `evidence/` – Supporting screenshots and test execution evidence
+- `Website_API_Comparison_Evidence.pdf` – Website and API behavior comparison evidence
+- API validation screenshots – Evidence of missing fields, invalid dates, and checkout-before-check-in behavior
 
 ## Testing Scope
 - Product analysis and exploratory testing
