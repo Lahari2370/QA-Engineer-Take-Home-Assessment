@@ -11,4 +11,3 @@ The SQL queries cover:
 
 The SQL validation findings are documented in the assessment report.
 
-**Note:** The sample database is separate from the live website and API.
