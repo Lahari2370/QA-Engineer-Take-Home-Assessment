@@ -25,7 +25,7 @@ This repository contains my QA Engineer take-home assessment, covering product a
 - Defect documentation and risk-based test strategy
 
 ## Walkthrough Video
-Video link: To be added
+[Watch the Assessment Walkthrough](https://drive.google.com/file/d/1v0dXw6nPKnFR2643CLwgcwLFCMhR3JXQ/view)
 
 ## AI Tool Usage
 AI tools were used for assistance with structuring and reviewing documentation. The testing observations, test execution, and evidence were checked against the application and assessment work.
