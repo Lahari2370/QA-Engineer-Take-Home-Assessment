@@ -15,6 +15,7 @@ This repository contains my QA Engineer take-home assessment, covering product a
 - `sql/` – SQL queries and results
 - `evidence/` – Supporting screenshots and test execution evidence
 - `Website_API_Comparison_Evidence.pdf` – Website and API behavior comparison evidence
+- `automation-assessment/` – Playwright JavaScript UI automation suite (3 automated tests)
 - API validation screenshots – Evidence of missing fields, invalid dates, and checkout-before-check-in behavior
 
 ## Testing Scope
